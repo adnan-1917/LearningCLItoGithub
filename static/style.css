@@ -1,0 +1,30 @@
+body {
+    background-color: #f8f9fa;
+}
+
+#habit-matrix table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 2px;
+}
+
+#habit-matrix th, #habit-matrix td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 0.5rem;
+}
+
+#habit-matrix .habit-name {
+    text-align: left;
+    white-space: nowrap;
+}
+
+#habit-matrix .completion-checkbox {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.delete-btn {
+    cursor: pointer;
+    color: red;
+}
